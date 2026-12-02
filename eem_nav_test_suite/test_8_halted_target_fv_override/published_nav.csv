@@ -1,0 +1,2 @@
+as_of_date,fund_ticker,shares_outstanding,published_nav_usd,expected_holdings_mv_usd,expected_div_receivable_usd,expected_deal_cash_receivable_usd,other_net_accruals_liabilities_usd,expected_total_net_assets_usd,fv_countries_rule,fx_fixing_rule
+2026-11-27,EEM,400000000,17.2009,6881867000.0,0.0,0.0,-1500000.0,6880367000.0,NONE,NY4PM

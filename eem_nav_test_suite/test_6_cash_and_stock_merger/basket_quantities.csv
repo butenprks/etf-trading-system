@@ -1,0 +1,7 @@
+As Of Date,Ticker,Name,Sector,Asset Class,Quantity,Market Value,Notional Value,Location,Exchange,Currency,ISIN,Weight (%)
+2026-11-27,2330,TAIWAN SEMICONDUCTOR MANUFACTURING,Information Technology,Equity,90000000.0,2887560000.0,2887560000.0,Taiwan,Taiwan Stock Exchange,TWD,TW0002330008,42.1717
+2026-11-27,0700,TENCENT HOLDINGS LTD,Communication Services,Equity,30000000.0,1581165000.0,1581165000.0,China,Hong Kong Exchanges And Clearing Ltd,HKD,KYG875721634,23.0923
+2026-11-27,005930,SAMSUNG ELECTRONICS LTD,Information Technology,Equity,25000000.0,1036750000.0,1036750000.0,South Korea,Korea Exchange (Stock Market),KRW,KR7005930003,15.1413
+2026-11-27,1211,BYD CO LTD H,Consumer Discretionary,Equity,15000000.0,520627500.0,520627500.0,China,Hong Kong Exchanges And Clearing Ltd,HKD,CNE100000296,7.6036
+2026-11-27,HDFCBANK,HDFC BANK LTD,Financials,Equity,35000000.0,721056000.0,721056000.0,India,National Stock Exchange Of India,INR,INE040A01034,10.5307
+2026-11-27,USD,USD CASH,Cash and/or Derivatives,Cash,100000000.0,100000000.0,100000000.0,United States,--,USD,CASH_USD,1.4605

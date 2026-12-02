@@ -1,0 +1,2 @@
+as_of_date,fund_ticker,shares_outstanding,published_nav_usd,expected_holdings_mv_usd,expected_div_receivable_usd,expected_deal_cash_receivable_usd,other_net_accruals_liabilities_usd,expected_total_net_assets_usd,fv_countries_rule,fx_fixing_rule
+2026-11-27,EEM,400000000,17.1432,6694857900.0,0.0,163914000.0,-1500000.0,6857271900.0,NONE,WMCO
